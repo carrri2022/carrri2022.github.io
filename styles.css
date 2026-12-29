@@ -579,13 +579,14 @@ select:focus-visible {
 /* Default eyes */
 .hero-art .eyes::before {
   content: "• ᴗ •";
-  font-size: 1rem; /* Adjust to match your original .eyes font size */
+  font-size: 35px; 
 }
 
 /* Closed/happy eyes when hovering anywhere over the cat card */
 .hero-art:hover .eyes::before {
   content: "- ᴗ -";
 }
+/* Blinking animation for devices without hover support */
 @keyframes cat-blink {
   0%, 92%, 100% { content: "• ᴗ •"; }
   95%, 98% { content: "- ᴗ -"; }
