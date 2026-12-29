@@ -571,29 +571,31 @@ select:focus-visible {
   color: var(--accent);
   text-decoration: underline;
 }
-/* Hide original text while keeping element layout */
+/* Hide original text while keeping layout */
 .hero-art .eyes {
   font-size: 0;
 }
 
-/* Default eyes */
+/* Default eyes with automatic periodic blink on all devices */
 .hero-art .eyes::before {
   content: "• ᴗ •";
-  font-size: 35px; 
+  font-size: 35px;
+  animation: cat-blink 5s infinite;
 }
 
-/* Closed/happy eyes when hovering anywhere over the cat card */
-.hero-art:hover .eyes::before {
+/* Keep eyes closed and pause periodic blink while hovering or pressing */
+.hero-art:hover .eyes::before,
+.hero-art:active .eyes::before {
+  animation: none;
   content: "- ᴗ -";
 }
-/* Blinking animation for devices without hover support */
-@keyframes cat-blink {
-  0%, 92%, 100% { content: "• ᴗ •"; }
-  95%, 98% { content: "- ᴗ -"; }
-}
 
-@media (hover: none) {
-  .hero-art .eyes::before {
-    animation: cat-blink 5s infinite;
+/* blinking animation */
+@keyframes cat-blink {
+  0%, 92%, 100% {
+    content: "• ᴗ •";
+  }
+  95%, 98% {
+    content: "- ᴗ -";
   }
 }
