@@ -82,6 +82,12 @@ nav {
   gap: 16px;
 }
 
+/* Positions the responsive navigation menu beside the brand. */
+.nav-menu { position: relative; }
+
+/* Keeps the mobile menu control out of the desktop navigation. */
+.nav-toggle { display: none; }
+
 /* Styles the prominent site brand name. */
 .brand {
   font-weight: 800;
@@ -535,14 +541,55 @@ select:focus-visible {
   .aboutbox { grid-template-columns: 1fr; gap: 20px; }
 }
 
+/* Replaces the crowded link row with a compact mobile menu. */
+@media (max-width: 780px) {
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 13px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 650;
+  }
+
+  .menu-icon { font-size: 1.15rem; }
+
+  .navlinks {
+    display: none;
+    position: absolute;
+    z-index: 6;
+    top: calc(100% + 16px);
+    right: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+    width: min(320px, calc(100vw - 36px));
+    padding: 10px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+  }
+
+  .nav-menu.is-open .navlinks { display: grid; }
+
+  .navlinks a {
+    padding: 10px 12px;
+    border-radius: 10px;
+  }
+
+  .navlinks a:hover { background: var(--bg); }
+
+  .navlinks .theme { margin: 3px 0 0 8px; }
+}
+
 /* Adjusts spacing and content for narrow mobile screens. */
 @media (max-width: 560px) {
   /* Tightens the content container padding. */
   .wrap { padding: 0 18px; }
-  /* Reduces spacing between navigation links. */
-  .navlinks { gap: 12px; }
-  /* Hides the About link to save header space. */
-  .navlinks a[href="#about"] { display: none; }
   /* Tightens hero-section spacing on mobile. */
   .hero { padding: 66px 0 45px; }
   /* Further reduces the hero artwork dimensions. */

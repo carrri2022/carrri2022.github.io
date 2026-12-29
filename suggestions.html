@@ -5,21 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ricky carr | Suggestion Box</title>
   <link rel="stylesheet" href="styles.css" />
+  <script src="js/navigation.js" defer></script>
   <script src="js/suggestions.js" defer></script>
 </head>
 <body>
   <header>
     <div class="wrap">
-      <nav>
+      <nav aria-label="Main navigation">
         <a class="brand" href="index.html">ricky <span>carr</span></a>
-        <div class="navlinks">
-          <a href="index.html#projects">Projects</a>
-          <a href="index.html#about">About</a>
-          <a href="resume.html">Resume</a>
-          <a href="suggestions.html">Suggestions</a>
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <button id="theme" class="theme" type="button" aria-label="Switch to dark mode">☾</button>
+        <div class="nav-menu">
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open menu">
+            <span class="menu-icon" aria-hidden="true">☰</span>
+            <span class="menu-label">Menu</span>
+          </button>
+          <div class="navlinks" id="site-navigation">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#about">About</a>
+            <a href="resume.html">Resume</a>
+            <a href="suggestions.html">Suggestions</a>
+            <a href="https://github.com/carrri2022" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/richardwadecarr/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <button id="theme" class="theme" type="button" aria-label="Switch to dark mode">☾</button>
+          </div>
         </div>
       </nav>
     </div>
