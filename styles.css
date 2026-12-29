@@ -566,3 +566,8 @@ select:focus-visible {
   /* Disables transitions and animations across all elements. */
   *, *::before, *::after { transition: none !important; }
 }
+
+.contact-link:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
