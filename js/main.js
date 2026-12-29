@@ -3,7 +3,7 @@
 
       // Define configuration values for the GitHub portfolio.
       const USER = "carrri2022";
-      const FEATURED = ["meowgua", "minimalboot"];
+      const FEATURED = ["meowgua", "fridgeful", "minimalboot"];
       const ICONS = ["✦", "♡", "◈", "◇", "✳", "☼"];
       const $ = id => document.getElementById(id);
 
