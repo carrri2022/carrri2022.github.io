@@ -74,7 +74,7 @@ header {
 }
 
 /* Aligns the brand, navigation links, and theme control. */
-av {
+nav {
   height: 74px;
   display: flex;
   align-items: center;
