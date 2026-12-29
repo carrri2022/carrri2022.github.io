@@ -571,3 +571,18 @@ select:focus-visible {
   color: var(--accent);
   text-decoration: underline;
 }
+/* Hide original text while keeping element layout */
+.hero-art .eyes {
+  font-size: 0;
+}
+
+/* Default eyes */
+.hero-art .eyes::before {
+  content: "• ᴗ •";
+  font-size: 1rem; /* Adjust to match your original .eyes font size */
+}
+
+/* Closed/happy eyes when hovering anywhere over the cat card */
+.hero-art:hover .eyes::before {
+  content: "- ᴗ -";
+}
