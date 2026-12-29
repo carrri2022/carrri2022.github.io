@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ricky carr | Suggestion Box</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="js/suggestions.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="index.html">ricky <span>carr</span></a>
+        <div class="navlinks">
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#about">About</a>
+          <a href="resume.html">Resume</a>
+          <a href="suggestions.html">Suggestions</a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <button id="theme" class="theme" type="button" aria-label="Switch to dark mode">☾</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="suggestions-container">
+    <div class="suggestion-hero">
+      <span class="eyebrow">Idea Workbench</span>
+      <h1>Project Suggestion Box</h1>
+      <p class="lead">
+        Have an idea for a useful tool, playful web app, or experiment? Drop your suggestion below and it will land straight in my inbox.
+      </p>
+    </div>
+
+    <section class="suggestion-section">
+      <form id="suggestion-form" class="suggestion-card">
+        <div class="field">
+          <label for="idea-title">Project Idea Title</label>
+          <input id="idea-title" name="title" type="text" placeholder="e.g., Automated plant watering tracker" required />
+        </div>
+
+        <div class="field">
+          <label for="idea-category">Category</label>
+          <select id="idea-category" name="category">
+            <option value="Web App">Web App</option>
+            <option value="System Utility">System Utility</option>
+            <option value="Music / Art Tool">Music / Art Tool</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="idea-details">How should it work?</label>
+          <textarea id="idea-details" name="details" rows="5" placeholder="Describe the problem it solves or any features you'd love to see..." required></textarea>
+        </div>
+
+        <div class="field">
+          <label for="sender-name">Your Name or Handle (optional)</label>
+          <input id="sender-name" name="sender" type="text" placeholder="Anonymous" />
+        </div>
+
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Send Suggestion ↗</button>
+          <p id="form-status" class="status" role="status"></p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year"></span> Ricky Carr. Built with care.</span>
+      <a class="contact-link" href="mailto:your-email@example.com">Contact Me</a>
+    </div>
+  </footer>
+</body>
+</html>

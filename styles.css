@@ -729,3 +729,92 @@ select:focus-visible {
   background: #303a50;
   color: #d4ddf4;
 }
+/* =========================================
+   Suggestion Box Page Styles
+   ========================================= */
+#suggestions-container {
+  padding-top: 48px;
+  padding-bottom: 64px;
+}
+
+.suggestion-hero {
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+}
+
+.suggestion-hero h1 {
+  margin: 12px 0 14px;
+  font-size: clamp(2.1rem, 4vw, 3rem);
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+
+#suggestions-container .suggestion-section {
+  padding: 32px 0;
+}
+
+.suggestion-card {
+  max-width: 680px;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.field label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.field input,
+.field select,
+.field textarea {
+  padding: 12px 15px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+  transition: border-color 0.2s;
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--accent);
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: 6px;
+}
+
+.form-actions .status {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+:root[data-theme="dark"] .btn.primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #101522;
+}
