@@ -599,3 +599,133 @@ select:focus-visible {
     content: "- ᴗ -";
   }
 }
+/* =========================================
+   Resume Page Styles
+   ========================================= */
+#resume-container {
+  padding-top: 48px;
+  padding-bottom: 64px;
+}
+
+.resume-hero {
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+}
+
+.resume-hero h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2.1rem, 4vw, 3rem);
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+
+.resume-hero .headline {
+  margin: 0 0 4px;
+  color: var(--accent);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.resume-hero .location {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+/* Override global 130px vertical section padding */
+#resume-container .resume-section {
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+#resume-container .resume-section:last-child {
+  border-bottom: none;
+}
+
+#resume-container .sectiontop {
+  margin-bottom: 16px;
+}
+
+#resume-container .sectiontop h2 {
+  font-size: 1.45rem;
+}
+
+.resume-lead {
+  margin: 0;
+  max-width: 780px;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+/* Experience & Education cards matching .card aesthetic */
+.resume-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.experience-item,
+.education-item {
+  padding: 22px 24px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: 0 6px 20px rgba(39, 55, 95, 0.045);
+}
+
+.experience-item h3,
+.education-item h3 {
+  margin: 0 0 4px;
+  font-size: 1.12rem;
+  letter-spacing: -0.02em;
+}
+
+.company-meta,
+.degree,
+.edu-dates {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.company-meta strong {
+  color: var(--ink);
+}
+
+.experience-item ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+  color: var(--muted);
+  font-size: 0.93rem;
+}
+
+.experience-item li {
+  margin-bottom: 6px;
+}
+
+.experience-item li:last-child {
+  margin-bottom: 0;
+}
+
+/* Reset list styling when using .badges on <ul> */
+#skills-list.badges {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 8px;
+}
+
+#skills-list .skill-tag {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #f1f3fa;
+  color: #58647e;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+:root[data-theme="dark"] #skills-list .skill-tag {
+  background: #303a50;
+  color: #d4ddf4;
+}
